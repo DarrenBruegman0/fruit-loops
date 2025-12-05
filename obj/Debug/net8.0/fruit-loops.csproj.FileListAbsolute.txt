@@ -1,0 +1,14 @@
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\bin\Debug\net8.0\fruit-loops.exe
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\bin\Debug\net8.0\fruit-loops.deps.json
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\bin\Debug\net8.0\fruit-loops.runtimeconfig.json
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\bin\Debug\net8.0\fruit-loops.dll
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\bin\Debug\net8.0\fruit-loops.pdb
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\fruit-loops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\fruit-loops.AssemblyInfoInputs.cache
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\fruit-loops.AssemblyInfo.cs
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\fruit-loops.csproj.CoreCompileInputs.cache
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\fruit-loops.dll
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\refint\fruit-loops.dll
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\fruit-loops.pdb
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\fruit-loops.genruntimeconfig.cache
+C:\Users\TBNRD\Downloads\projects\text rpg\fruit-loops\obj\Debug\net8.0\ref\fruit-loops.dll
